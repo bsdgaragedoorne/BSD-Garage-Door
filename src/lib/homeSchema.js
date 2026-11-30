@@ -8,7 +8,7 @@ export const homeLocalBusinessSchema = {
   '@id': 'https://bsdgaragedoorservices.com/#localbusiness',
   name: 'BSD Garage Door',
   url: 'https://bsdgaragedoorservices.com/',
-  telephone: '+18432793345',
+  telephone: '+15082767435',
   email: 'bsdgaragedoorne@gmail.com',
   description:
     'BSD Garage Door provides garage door services in Franklin, MA, including garage door repair, garage door fix, and garage door installation. Services include garage door opener repair, LiftMaster garage door repair, garage door spring replacement, garage door sensor repair, garage door roller replacement, and garage door weather seal replacement. The company also provides garage door keypad installation, garage door remote replacement, commercial garage door repair, and emergency garage door repair for residential and commercial properties in Franklin and surrounding areas.',

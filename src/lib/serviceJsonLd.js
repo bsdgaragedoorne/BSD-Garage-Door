@@ -17,7 +17,7 @@ const PROVIDER = {
   '@type': 'LocalBusiness',
   name: 'BSD Garage Door',
   url: `${DOMAIN}/`,
-  telephone: '+18432793345',
+  telephone: '+15082767435',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '275 Washington St Unit A8',

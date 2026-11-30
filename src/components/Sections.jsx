@@ -47,7 +47,7 @@ export function AboutIntro() {
               src="/img/van-clean-780.webp"
               srcSet="/img/van-clean-520.webp 520w, /img/van-clean-780.webp 780w, /img/van-clean-1040.webp 1040w"
               sizes="(min-width: 1000px) 38vw, 86vw"
-              alt="BSD Garage Door service van signed with the company logo and phone number 843-279-3345"
+              alt="BSD Garage Door branded service van"
               title="BSD Garage Door service van in Franklin, MA"
               width="1040"
               height="607"

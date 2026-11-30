@@ -9,9 +9,9 @@ export const SITE_URL = 'https://bsdgaragedoorservices.com';
 export const biz = {
   name: 'BSD Garage Door',
   legalName: 'BSD Garage Door',
-  phone: '843-279-3345',
-  phoneHref: 'tel:+18432793345',
-  phoneRaw: '+18432793345',
+  phone: '(508) 276-7435',
+  phoneHref: 'tel:+15082767435',
+  phoneRaw: '+15082767435',
   email: 'bsdgaragedoorne@gmail.com',
   emailHref: 'mailto:bsdgaragedoorne@gmail.com',
   street: '275 Washington St Unit A8',

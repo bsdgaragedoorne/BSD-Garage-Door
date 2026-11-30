@@ -15,7 +15,7 @@ export const springsServiceSchema = {
         '@type': 'LocalBusiness',
         name: 'BSD Garage Door',
         url: 'https://bsdgaragedoorservices.com/',
-        telephone: '+18432793345',
+        telephone: '+15082767435',
         address: {
           '@type': 'PostalAddress',
           streetAddress: '275 Washington St Unit A8',

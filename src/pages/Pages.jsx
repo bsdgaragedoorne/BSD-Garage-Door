@@ -433,7 +433,7 @@ export function Privacy() {
         <br />
         Email: <a href={biz.emailHref}>{biz.email}</a>
         <br />
-        Phone: <a href={biz.phoneHref}>+1 843-279-3345</a>
+        Phone: <a href={biz.phoneHref}>(508) 276-7435</a>
         <br />
         Website: https://bsdgaragedoorservices.com/
       </p>
@@ -520,7 +520,7 @@ export function Terms() {
         <br />
         Email: <a href={biz.emailHref}>{biz.email}</a>
         <br />
-        Phone: <a href={biz.phoneHref}>+1 843-279-3345</a>
+        Phone: <a href={biz.phoneHref}>(508) 276-7435</a>
         <br />
         Website: https://bsdgaragedoorservices.com/
       </p>
