@@ -1,3 +1,7 @@
+# gs-tools: duplicate post removed
+/blogs/fix-or-replace-faulty-garage-door-unknown/  /blogs/fix-replace-faulty-garage-door-opener/  301
+/blogs/when-to-call-emergency-garage-door-unknown/  /blogs/emergency-garage-door-repair/  301
+
 # The site ships as index pages only - individual service and city pages were
 # not part of the build, so anything pointing at them folds up one level.
 /services/*        /services       301
